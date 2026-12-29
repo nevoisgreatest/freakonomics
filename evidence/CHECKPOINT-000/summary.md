@@ -21,6 +21,12 @@ Record the local development environment (GATE 0: Environment Inventory) without
    git status; git remote -v (redacted); git branch --show-current;
    environment variable names filtered by VERCEL|SUPABASE|R2|CLOUDFLARE|RAILWAY|RENDER
 10. Get-Content evidence/CHECKPOINT-000/inventory.txt
+11. git add (inventory.txt, summary.md) ; git commit -m "CHECKPOINT-000: Environment inventory"
+12. git rev-parse HEAD ; recorded the hash in summary.md
+13. git add summary.md ; git commit -m "CHECKPOINT-000: Record commit hash"
+14. git push -u origin checkpoint/000-environment-inventory ; git status -sb
+15. Opened PR #1 on GitHub: https://github.com/nevoisgreatest/freakonomics/pull/1
+16. QC correction: git log ; git rev-parse HEAD ; edited summary.md ; git add ; git commit -m "CHECKPOINT-000: Complete evidence recap" ; git push ; git ls-remote
 
 ## EVIDENCE FILES
 - evidence/CHECKPOINT-000/inventory.txt
@@ -44,8 +50,10 @@ origin  https://github.com/nevoisgreatest/freakonomics.git (push)
 
 ## COMMIT HASH
 909e618a85e3c37cae32db1c2264322593cd0179 (inventory commit)
+97b509aa4b6ba58955ef69fb135fd982fdb2d4d9 (hash record commit)
 
 ## SECRETS CONFIRMATION
+SECRETS CONFIRMATION: No secret values were printed or committed. (Applies to inventory.txt and summary.md.)
 The inventory records no environment variable values. No matching variable names were found. No tokens or passwords appear in the output reviewed.
 
 ## BLOCKERS
