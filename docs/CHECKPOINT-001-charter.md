@@ -1,10 +1,10 @@
 ﻿# Freakonomics Marketing App — Project Charter
 
-**Version:** 1.3.1
+**Version:** 1.3.2
 
 **Status:** Approved by product owner. Locked.
 
-**Source:** Idea Brief v1.3.1 (LOCKED)
+**Source:** Idea Brief v1.3.2 (LOCKED)
 
 **Supersedes:** v1.2, v1.1, v1.0, v0.1.
 
@@ -70,7 +70,7 @@ Businesses spend on marketing but often cannot tell what brings in sales or brin
 
 **Channels:** email in Phase A (automated follow-up); SMS test optional; WhatsApp and ads management roadmap only; YouTube/Snapchat Phase B.
 
-**Payment — manual retainer (corrected):** the business pays to the till → the Freakonomics team confirms payment manually from the M-Pesa SMS/statement → the Freakonomics team activates service manually → 5 days before service end, a reminder is sent to the business → on the last day, the Freakonomics owner is notified → the Freakonomics owner calls the business for feedback → the business pays again to continue. No Daraja, no STK push, no auto-recurring.
+**Payment — manual retainer (corrected):** the business pays to the **M-Pesa till or by bank transfer** → the **Freakonomics team** confirms payment manually from the **M-Pesa SMS/statement or bank statement** → the **Freakonomics team** activates service manually → 5 days before service end, a reminder is sent to the business → on the last day, the **Freakonomics owner** is notified → the **Freakonomics owner** calls the business for feedback → the business pays again to continue. No Daraja, no STK push, no auto-recurring.
 
 **Offline staff entry:** deferred, not Phase A.
 
@@ -139,5 +139,4 @@ AI bot; AI captioning; AI-written recommendations; automatic posting to social p
 
 - Pilot business: TBD (product owner's own business acceptable as pilot).
 - Pricing: TBD.
-- Image/carousel upload size limits: to be set at architecture gate.
 - 10-owner interviews: run in parallel, do not block the charter.
