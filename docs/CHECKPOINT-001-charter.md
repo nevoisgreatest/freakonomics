@@ -1,10 +1,10 @@
 ﻿# Freakonomics Marketing App — Project Charter
 
-**Version:** 1.3
+**Version:** 1.3.1
 
 **Status:** Approved by product owner. Locked.
 
-**Source:** Idea Brief v1.3 (LOCKED)
+**Source:** Idea Brief v1.3.1 (LOCKED)
 
 **Supersedes:** v1.2, v1.1, v1.0, v0.1.
 
