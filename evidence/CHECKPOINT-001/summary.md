@@ -22,6 +22,8 @@ Charter commit
 10. Updated summary.md ; git add ; git commit -m "CHECKPOINT-001: Record commit hash" ; git push
 11. git rev-parse HEAD ; git ls-remote (branch, PR, main) ; git status -sb
 
+12. Applied erratum v1.3.1 ; git diff ; git add ; git commit -m "CHECKPOINT-001: Apply erratum v1.3.1" ; git push ; git ls-remote ; git status -sb
+
 ## EVIDENCE FILES
 - docs/CHECKPOINT-001-charter.md
 - evidence/CHECKPOINT-001/summary.md
@@ -34,6 +36,7 @@ Claude (developer) formatted the brief into the required section order without c
 
 ## SOURCE
 Idea Brief v1.3 (LOCKED)
+ERRATUM: v1.3.1 applied — staff do not upload content.
 
 ## SCOPE CONFIRMATION
 Documentation only. No code, no installs, no architecture decisions, no API calls.
@@ -47,4 +50,4 @@ The hash record commit cannot contain its own SHA; it is reported in the recap.
 
 ## BLOCKERS
 None for CHECKPOINT-001.
-Open note for product owner: the brief lets staff upload content (Filming flow), but the roles table and acceptance criteria do not grant staff that permission. Copied unchanged.
+Resolved: the Filming flow contradiction, by erratum v1.3.1.

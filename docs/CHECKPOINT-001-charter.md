@@ -41,14 +41,14 @@ Businesses spend on marketing but often cannot tell what brings in sales or brin
 |---|---|---|
 | Business owner / manager | Client owner or management | Full business access: upload, request filming, approve/download posts, create campaigns/codes, record sales, capture customers, view sales and social dashboards, invite/remove users, assign PINs, view customer contacts, correct sale entries (audit-logged). Also has all Client Marketing Team access. |
 | Client marketing team (optional role) | Client's marketing staff | Upload, request filming, approve/download if business owner grants, create campaigns/codes, capture customers, view dashboards, view contacts. Cannot manage users or billing. |
-| Staff (front-line) | Waiter, cashier, security, receptionist, sales assistant | Record sale with campaign code and amount; separate screen to capture customer email/phone with consent; record opt-out. Cannot view dashboards, totals, content, other staff entries, or other businesses. Own entries only. PIN login issued by business owner. |
+| Staff (front-line) | Waiter, cashier, security, receptionist, sales assistant | Record sale with campaign code and amount; separate screen to capture customer email/phone with consent; record opt-out. Cannot view dashboards, totals, content, other staff entries, or other businesses. Own entries only. PIN login issued by business owner. Cannot upload content. |
 | Freakonomics team | Your side | Support, managed posting where business requests, manual edit fulfilment, caption writing, professional recommendations, payment confirmation, activation. |
 
 ## Phase A demo flows
 
 **Upload:** the business owner or client marketing team uploads video, image, carousel, or a mixture. Video limit: max 5 min / 150 MB; image/carousel limits set at architecture gate.
 
-**Filming (corrected):** the business owner, client marketing team, or staff may film and upload content themselves. Alternatively, the business owner or client marketing team submits a filming request describing what they want filmed; the Freakonomics team fulfils it. Filming is optional on both sides.
+**Filming:** the business owner or client marketing team may film and upload content themselves. Alternatively, the business owner or client marketing team submits a **filming request** describing what they want filmed; the **Freakonomics team** fulfils it. Filming is optional on both sides.
 
 **Edit choice at upload:** the business chooses app edit or manual edit. Manual edit is part of the paid service and fulfilled by the Freakonomics team.
 
@@ -91,7 +91,7 @@ From PDF "Done when" table, adapted to v1.3.
 | Feature | Done when |
 |---|---|
 | Accounts and roles | Each role sees only what its role allows; no business sees another's data; enforced at database level (Supabase RLS), not just UI |
-| Content upload and filming requests | From a phone, the business owner or client marketing team can upload video, image, carousel, or a mixture, or submit a filming request |
+| Content upload and filming requests | From a phone, the business owner or client marketing team can upload video, image, carousel, or a mixture, or submit a filming request. Staff are not permitted to upload content. |
 | Content creation | Uploaded or filmed material yields draft posts (clips, images, carousels) and captions the business can edit, approve, and download; manual edit fulfilled by the Freakonomics team |
 | Campaign codes | Each campaign has its own code, attachable via caption, QR, or link/UTM; staff can record a sale with amount in a few seconds |
 | Sales dashboard | Business owner sees sales count and value per campaign; social analytics pulled from connected accounts (read-only) |
