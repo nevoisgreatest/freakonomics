@@ -20,6 +20,7 @@ Architecture commit
 8. Opened PR #3: https://github.com/nevoisgreatest/freakonomics/pull/3
 9. Updated summary.md ; git add ; git commit -m "CHECKPOINT-002: Record commit hash" ; git push
 10. git rev-parse HEAD ; git ls-remote ; git diff --name-only ; git status -sb
+11. QC correction: edited charter Payment row and summary.md ; git diff ; git add ; git commit -m "CHECKPOINT-002: Align payment acceptance criterion with erratum v1.3.2" ; git push ; git rev-parse HEAD ; git ls-remote ; git status -sb
 
 ## EVIDENCE FILES
 - docs/CHECKPOINT-002-architecture.md
@@ -48,7 +49,7 @@ Idea Brief v1.3.2 (LOCKED) + CHECKPOINT-002 product owner decisions
 9. Privacy notice: in-app page + downloadable PDF + consent checkbox at capture
 10. Audit log retention: 12 months minimum
 11. Backend host: Railway (video worker), per Railway Free Tier PDF reviewed 30 December 2026
-12. Bank transfer: restored per erratum v1.3.2 (M-Pesa till + bank transfer)
+12. Bank transfer: restored per erratum v1.3.2 (M-Pesa till + bank transfer) — acceptance criteria row updated in this correction
 
 ## SCOPE CONFIRMATION
 Documentation only. No code, no installs, no architecture decisions invented by Claude, no API calls.

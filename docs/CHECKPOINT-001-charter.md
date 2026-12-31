@@ -97,7 +97,7 @@ From PDF "Done when" table, adapted to v1.3.
 | Sales dashboard | Business owner sees sales count and value per campaign; social analytics pulled from connected accounts (read-only) |
 | Staff customer capture | Separate screen captures email/phone with explicit consent; no consent = no marketing contact; opt-out recorded; staff PIN login |
 | Email follow-up | Consented contacts receive rule-based automated email until repeat purchase; templates by Freakonomics team; opt-out link |
-| Payment | Manual till + manual confirmation + manual activation + reminder cadence + end-of-month feedback call |
+| Payment | Manual till or bank transfer + manual confirmation + manual activation + reminder cadence + end-of-month feedback call |
 | Recommendations | Written by Freakonomics team, downloadable by business |
 
 ## Out of scope for Phase A
