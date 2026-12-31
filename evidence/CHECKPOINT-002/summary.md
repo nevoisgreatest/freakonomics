@@ -10,7 +10,16 @@ Lock architecture and environment design derived from Idea Brief v1.3.2 and CHEC
 Architecture commit
 
 ## COMMANDS RUN
-(complete list, filled after Step 5)
+1. Charter header fix: git checkout main ; git pull ; git fetch ; git checkout -b checkpoint/002-architecture (from checkpoint/001-charter) ; edit ; git add ; git commit ; git push
+2. PR #1 and PR #2 merged to main on GitHub
+3. git checkout main ; git pull ; git log ; git ls-tree ; git checkout checkpoint/002-architecture ; New-Item evidence/CHECKPOINT-002 ; git status -sb
+4. Charter erratum v1.3.2: edit ; git diff ; git add ; git commit
+5. Downloaded the architecture file ; Get-FileHash ; Copy-Item to docs ; git status
+6. Wrote summary.md ; git status
+7. git add (architecture, summary) ; git commit -m "CHECKPOINT-002: Architecture and environment design" ; git push
+8. Opened PR #3: https://github.com/nevoisgreatest/freakonomics/pull/3
+9. Updated summary.md ; git add ; git commit -m "CHECKPOINT-002: Record commit hash" ; git push
+10. git rev-parse HEAD ; git ls-remote ; git diff --name-only ; git status -sb
 
 ## EVIDENCE FILES
 - docs/CHECKPOINT-002-architecture.md
@@ -48,7 +57,8 @@ Documentation only. No code, no installs, no architecture decisions invented by 
 No secret values were printed or committed.
 
 ## COMMIT HASH
-(filled after Step 5)
+707e33229f1999d922a6422d4433f841e7121dac (architecture commit)
+The hash record commit cannot contain its own SHA; it is reported in the recap.
 
 ## BLOCKERS
 None for CHECKPOINT-002.
