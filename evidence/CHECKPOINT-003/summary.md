@@ -10,7 +10,17 @@ Establish repository skeleton. No features.
 Scaffold commit
 
 ## COMMANDS RUN
-(complete list, filled after Step 11)
+1. git status ; git checkout main ; git pull ; git checkout -b checkpoint/003-scaffold (first attempt stopped on an untracked file; rerun succeeded)
+2. node --version ; npm --version ; docker --version ; docker info ; git config check
+3. New-Item directories ; npx create-next-app@15 web (options as locked) ; nested .git check
+4. Created worker, migrations README, root files and scaffold notes
+5. Added .env.* to .gitignore ; git check-ignore ; npm run build
+6. npm run dev
+7. docker build ; docker run
+8. Wrote summary.md ; git add ; git commit ; git push -u (first attempt stopped at the 8b confirmation prompt)
+9. Opened PR #4: https://github.com/nevoisgreatest/freakonomics/pull/4
+10. Updated summary.md ; git add ; git commit -m "CHECKPOINT-003: Record commit hash" ; git push
+11. git rev-parse HEAD ; git ls-remote ; git status -sb
 
 ## EVIDENCE FILES
 - apps/web/
@@ -50,7 +60,8 @@ Scaffold only. No features, no auth, no upload, no database connection, no deplo
 No secret values were printed or committed. .env.example contains names only.
 
 ## COMMIT HASH
-(filled after commit)
+c003a413ace8fee18c7f9bb5a77c06332ac7f233 (scaffold commit)
+The hash record commit cannot contain its own SHA; it is reported in the recap.
 
 ## BLOCKERS
 None.
