@@ -21,6 +21,8 @@ Scaffold commit
 9. Opened PR #4: https://github.com/nevoisgreatest/freakonomics/pull/4
 10. Updated summary.md ; git add ; git commit -m "CHECKPOINT-003: Record commit hash" ; git push
 11. git rev-parse HEAD ; git ls-remote ; git status -sb
+12. npm audit ; npm audit --json ; npm view next versions ; npm view next@15.5.31 dependencies.postcss
+13. Updated summary.md ; git add ; git commit -m "CHECKPOINT-003: Record npm audit CVE details" ; git push ; git rev-parse HEAD ; git ls-remote ; git status -sb
 
 ## EVIDENCE FILES
 - apps/web/
@@ -66,3 +68,10 @@ The hash record commit cannot contain its own SHA; it is reported in the recap.
 ## BLOCKERS
 None.
 Note: npm install reported 2 vulnerabilities (1 moderate, 1 high). npm audit fix was not run.
+
+## Deferred: npm audit
+CVE/GHSA IDs: GHSA-qx2v-qp2m-jg93 (moderate), GHSA-6g55-p6wh-862q (high), GHSA-fxqj-rqcc-2cmp (moderate), GHSA-r28c-9q8g-f849 (high)
+Affected packages: postcss (high), bundled inside next (moderate)
+Vulnerable range: postcss <=8.5.22; next 9.3.4-canary.0 - 16.3.0-preview.10
+Patched Next.js 15.x available: no (latest 15.x is 15.5.31, which bundles postcss 8.4.31)
+Action taken: no action, deferred to pre-deployment. No packages changed; npm audit fix --force not applied.
